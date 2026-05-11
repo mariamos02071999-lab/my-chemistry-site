@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор молярной массы</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav class="menu">
+        <a href="index.html">Главная</a>
+        <a href="periodic.html">Таблица Менделеева</a>
+        <a href="calculator.html">Калькулятор массы</a>
+    </nav>
+    <div class="container">
+        <h1>Калькулятор молярной массы</h1>
+        <p>Введите формулу вещества, например: <strong>H2O, H2SO4, Ca(OH)2, Fe2O3</strong></p>
+        <input type="text" id="formulaInput" placeholder="Например, H2O">
+        <button onclick="calculate()">Рассчитать</button>
+        <div class="result" id="result"></div>
+    </div>
+</body>
+</html>
